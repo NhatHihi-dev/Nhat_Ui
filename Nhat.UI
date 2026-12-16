@@ -3169,14 +3169,14 @@ end
 -- 窗口
 --------------------------------------------------------------------------
 WindUI.Strings = {
-	CloseTitle = "关闭窗口",
-	CloseContent = "确定要关闭窗口吗? 关闭后需要重新执行脚本才能再次打开。",
-	Cancel = "取消",
-	Close = "关闭",
-	Hidden = "界面已隐藏",
-	Reopen = "按 %s 重新打开",
-	Search = "搜索...",
-	Anonymous = "匿名用户",
+	CloseTitle = "Đóng giao diện",
+	CloseContent = "Bạn có chắc chắn muốn đóng giao diện không? Bạn cần chạy lại script để mở lại sau khi đã đóng.",
+	Cancel = "Hủy bỏ",
+	Close = "Đóng giao diện",
+	Hidden = "Giao diện đã bị ẩn.",
+	Reopen = "Mở lại bằng cách nhấn %s",
+	Search = "Search...",
+	Anonymous = "Người dùng ẩn danh",
 }
 
 local TOPBAR = 52
